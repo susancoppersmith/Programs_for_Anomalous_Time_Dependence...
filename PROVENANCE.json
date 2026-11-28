@@ -1,0 +1,665 @@
+{
+  "source_upload": "Github upload files.zip",
+  "source_upload_sha256": "dc3eb632150fd7c7077f0deee2726c94c50fc5cb007f652118242ad1e9f65c93",
+  "source_files": [
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/DATA_LICENSE_AND_ATTRIBUTION.md",
+      "path": "figure_1/DATA_LICENSE_AND_ATTRIBUTION.md",
+      "sha256": "a17c22cb48b38b1925afb866bd4a08170f30aa7711b03d6f8a82ddc52f6f9338",
+      "bytes": 2337
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/LICENSE",
+      "path": "figure_1/LICENSE",
+      "sha256": "8d5a402eda7dc7189a6c86692a7c03fcf77c899d4cca2617c9aed4e6961572b4",
+      "bytes": 1074
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/README.md",
+      "path": "figure_1/README.md",
+      "sha256": "ec7a98f23a0e730bb0a66214aa6151f4a0e5df537b793d69d434fbdec2677c5b",
+      "bytes": 4325
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/data/manifest.json",
+      "path": "figure_1/data/manifest.json",
+      "sha256": "2636a834a27172e5b079324e51473f918ca5f92e0144e6fc1b2ba458286b8e4a",
+      "bytes": 2313
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/data/run1_part1.json.gz",
+      "path": "figure_1/data/run1_part1.json.gz",
+      "sha256": "a5a803ee6914891dabfa1905ea3d2cd61d527ab28669e95b72d9546594499ce5",
+      "bytes": 5542158
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/data/run1_part2.json.gz",
+      "path": "figure_1/data/run1_part2.json.gz",
+      "sha256": "f3a28ed9b9881a8c891dc783cb782ba0cd26bdad4d2e5459b970e961f754f287",
+      "bytes": 5956021
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/data/run1_part3.json.gz",
+      "path": "figure_1/data/run1_part3.json.gz",
+      "sha256": "d36f54be8a74709a1babc6eca29f229fc2eb2afffce470cf8e0e1b5f4122db73",
+      "bytes": 2993392
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/dataset_metadata.json",
+      "path": "figure_1/dataset_metadata.json",
+      "sha256": "6c96def11680168f7718457334b32fa967f49d3a63725a4883a96218f2ea37b6",
+      "bytes": 3818
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/output/run1_figure1_revised_exposure.pdf",
+      "path": "figure_1/output/run1_figure1_revised_exposure.pdf",
+      "sha256": "4c198dba47500140a5c15487c831529aaa340b9c0461290326249ef83df24836",
+      "bytes": 28806
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/output/run1_figure1_revised_exposure.png",
+      "path": "figure_1/output/run1_figure1_revised_exposure.png",
+      "sha256": "4b07d7c7f4bb1f09a03cb99cf2ee98e7ec4d38ec164501e3cab3c83ea9f13127",
+      "bytes": 321406
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/output/run1_revised_exposure_summary.json",
+      "path": "figure_1/output/run1_revised_exposure_summary.json",
+      "sha256": "508f172382dce6e1efd056f6d108a8af021d58c1ac71871c54203e081bc78a7b",
+      "bytes": 2839
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/plot_figure.py",
+      "path": "figure_1/plot_figure.py",
+      "sha256": "af315950f9b4407a06380d8317090477c34a3e6b686712e878994716d54eaad0",
+      "bytes": 12115
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_1/requirements.txt",
+      "path": "figure_1/requirements.txt",
+      "sha256": "d19ff3a75bcf2620ef0b06ba44d6820e6caf32cd1e17648ee4dc3a191b01425d",
+      "bytes": 96
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/DATA_LICENSE_AND_ATTRIBUTION.md",
+      "path": "figure_S1/DATA_LICENSE_AND_ATTRIBUTION.md",
+      "sha256": "a17c22cb48b38b1925afb866bd4a08170f30aa7711b03d6f8a82ddc52f6f9338",
+      "bytes": 2337
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/LICENSE",
+      "path": "figure_S1/LICENSE",
+      "sha256": "8d5a402eda7dc7189a6c86692a7c03fcf77c899d4cca2617c9aed4e6961572b4",
+      "bytes": 1074
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/README.md",
+      "path": "figure_S1/README.md",
+      "sha256": "d63805adf608b14728d133ca1aa73081dbf960be1530d0f97dd137a658d7d01f",
+      "bytes": 4381
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/data/manifest.json",
+      "path": "figure_S1/data/manifest.json",
+      "sha256": "e110fb7fe278a28666188562fc9597f37d3090a933157177e031a628b7dae76a",
+      "bytes": 2318
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/data/run2_part1.json.gz",
+      "path": "figure_S1/data/run2_part1.json.gz",
+      "sha256": "2800cc227fc1601eafc6ecacaf1d056d2fdc1e7b7e64c34c516e5bc2e65e1eab",
+      "bytes": 4746861
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/data/run2_part2.json.gz",
+      "path": "figure_S1/data/run2_part2.json.gz",
+      "sha256": "570fdded5ba5f08f876a250d654e57d61416365cb73cfe29fb2eb0fb5521c5b7",
+      "bytes": 9420712
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/data/run2_part3.json.gz",
+      "path": "figure_S1/data/run2_part3.json.gz",
+      "sha256": "bdfe19238c6f2c6e28e500389fc3e9454042b84083df1828a838ded0a9f63d00",
+      "bytes": 5989602
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/dataset_metadata.json",
+      "path": "figure_S1/dataset_metadata.json",
+      "sha256": "6c96def11680168f7718457334b32fa967f49d3a63725a4883a96218f2ea37b6",
+      "bytes": 3818
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/output/figure_S1_cumulative_revised_exposure.pdf",
+      "path": "figure_S1/output/figure_S1_cumulative_revised_exposure.pdf",
+      "sha256": "5e7c497000d15bc0d21e9ae63043136d363cbe439b66ef7c9c448ca70b8bfdd2",
+      "bytes": 17103
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/output/figure_S1_cumulative_revised_exposure.png",
+      "path": "figure_S1/output/figure_S1_cumulative_revised_exposure.png",
+      "sha256": "7e4a8422178e21d05bbe23ed434ed48121c3dc1342b806d501d276937e378e76",
+      "bytes": 176085
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/output/figure_S1_rate_revised_exposure.pdf",
+      "path": "figure_S1/output/figure_S1_rate_revised_exposure.pdf",
+      "sha256": "a318f422e76879d979f7f3f4d2d9d7c170e09a019dab71336d6a2d3c9e7d24d3",
+      "bytes": 20902
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/output/figure_S1_rate_revised_exposure.png",
+      "path": "figure_S1/output/figure_S1_rate_revised_exposure.png",
+      "sha256": "031a25a2f24a9d22fe49e100535b13d11e53a1fdcebb49b9703abd53c02eecbf",
+      "bytes": 246362
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/output/figure_S1_revised_exposure.pdf",
+      "path": "figure_S1/output/figure_S1_revised_exposure.pdf",
+      "sha256": "d79f24e1ba8d629c20c1928ea380fc65ecb18f8d1a76d2d4310cb2723e0a76b0",
+      "bytes": 27693
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/output/figure_S1_revised_exposure.png",
+      "path": "figure_S1/output/figure_S1_revised_exposure.png",
+      "sha256": "4fe48949e6febbbc142cec7ba69d65bd1c21e0651e502f7a55c01b3b8e8ab133",
+      "bytes": 385841
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/output/figure_S1_revised_exposure_summary.json",
+      "path": "figure_S1/output/figure_S1_revised_exposure_summary.json",
+      "sha256": "30609907d3ffc7d3265f6c4bf0d23525e4e5967436abb4b7a31a1f9776b653cc",
+      "bytes": 2877
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/plot_figure.py",
+      "path": "figure_S1/plot_figure.py",
+      "sha256": "24b54e727fc4c5a2a541cb2ad15f26ccd044e89c0e12e32b0aa5491d996a38bb",
+      "bytes": 12629
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S1/requirements.txt",
+      "path": "figure_S1/requirements.txt",
+      "sha256": "d19ff3a75bcf2620ef0b06ba44d6820e6caf32cd1e17648ee4dc3a191b01425d",
+      "bytes": 96
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/DATA_LICENSE_AND_ATTRIBUTION.md",
+      "path": "figure_S2/DATA_LICENSE_AND_ATTRIBUTION.md",
+      "sha256": "a17c22cb48b38b1925afb866bd4a08170f30aa7711b03d6f8a82ddc52f6f9338",
+      "bytes": 2337
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/LICENSE",
+      "path": "figure_S2/LICENSE",
+      "sha256": "8d5a402eda7dc7189a6c86692a7c03fcf77c899d4cca2617c9aed4e6961572b4",
+      "bytes": 1074
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/README.md",
+      "path": "figure_S2/README.md",
+      "sha256": "e6be0c0986a71b3af4fae168bb077773d7a105c14eed84eee41676be3ab5172e",
+      "bytes": 4385
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/data/manifest.json",
+      "path": "figure_S2/data/manifest.json",
+      "sha256": "7b7de39bc10f01b69dd81c25c4c4350fef1c7efb02d003ea051ee7032a9503d9",
+      "bytes": 1657
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/data/run3_part1.json.gz",
+      "path": "figure_S2/data/run3_part1.json.gz",
+      "sha256": "6966c945e017e57e07119e33d690c3637b76c230552f69d0fd28e96d0aa4e0a0",
+      "bytes": 8342092
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/data/run3_part2.json.gz",
+      "path": "figure_S2/data/run3_part2.json.gz",
+      "sha256": "5b8ebc3f128b460e8d2e2e20ec9f86ae34585fe4f819754332fca792a1f32347",
+      "bytes": 6763954
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/dataset_metadata.json",
+      "path": "figure_S2/dataset_metadata.json",
+      "sha256": "6c96def11680168f7718457334b32fa967f49d3a63725a4883a96218f2ea37b6",
+      "bytes": 3818
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/output/figure_S2_cumulative_revised_exposure.pdf",
+      "path": "figure_S2/output/figure_S2_cumulative_revised_exposure.pdf",
+      "sha256": "7db0441a182577c5a584e2896d06e95d65be62c404f1ab4275bbb53a34b0a890",
+      "bytes": 16037
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/output/figure_S2_cumulative_revised_exposure.png",
+      "path": "figure_S2/output/figure_S2_cumulative_revised_exposure.png",
+      "sha256": "2aea7e585fa0dab2a213a1b23a3ff95b866fbf4f41a7959792f74f1c2e42eb80",
+      "bytes": 167958
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/output/figure_S2_rate_revised_exposure.pdf",
+      "path": "figure_S2/output/figure_S2_rate_revised_exposure.pdf",
+      "sha256": "5e6ff41a737235066acbc1ae46d874255157dcae4b9d2ff9b74d17a2a702c769",
+      "bytes": 20479
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/output/figure_S2_rate_revised_exposure.png",
+      "path": "figure_S2/output/figure_S2_rate_revised_exposure.png",
+      "sha256": "ea3987e73c9bb75a4a8425ff9f893a81f396a2c537bb414faa0f06dde3122381",
+      "bytes": 254444
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/output/figure_S2_revised_exposure.pdf",
+      "path": "figure_S2/output/figure_S2_revised_exposure.pdf",
+      "sha256": "ebe9894cf057e8d0540aa3b85cc9415cf69753dcbcf7e0e52b07067ebf86cef7",
+      "bytes": 26324
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/output/figure_S2_revised_exposure.png",
+      "path": "figure_S2/output/figure_S2_revised_exposure.png",
+      "sha256": "ee5ad5f27d2eafb6e34de56b40559d75e1c8e67e162d406fdbac20ab4a6b5830",
+      "bytes": 384032
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/output/figure_S2_revised_exposure_summary.json",
+      "path": "figure_S2/output/figure_S2_revised_exposure_summary.json",
+      "sha256": "3adeec0d464f33204625254d83ec54e0eec86d17d8d28c9dc1f597708734646a",
+      "bytes": 2448
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/plot_figure.py",
+      "path": "figure_S2/plot_figure.py",
+      "sha256": "5880c3720aac5d8c650de8e3da1e822fc95a851674ad459182c24ce0813babb0",
+      "bytes": 12629
+    },
+    {
+      "package": "Figures_1_S1_S2_repository.zip",
+      "member": "Figures_1_S1_S2_repository/figure_S2/requirements.txt",
+      "path": "figure_S2/requirements.txt",
+      "sha256": "d19ff3a75bcf2620ef0b06ba44d6820e6caf32cd1e17648ee4dc3a191b01425d",
+      "bytes": 96
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "generate_figures.py",
+      "path": "figure_2/generate_figures.py",
+      "sha256": "1f654d7ac47da6549941a37afe9529755cc3bda1b28fea1bc63c525a46b3d6a7",
+      "bytes": 7882
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "data/3.1 kV_cm.csv",
+      "path": "figure_2/data/3.1 kV_cm.csv",
+      "sha256": "4ac4e8c61950f20789343f4756fee6dfbb4ceda81bce2efcd1ec63812f20c65d",
+      "bytes": 2204
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "data/colla_fig3_digitized.csv",
+      "path": "figure_2/data/colla_fig3_digitized.csv",
+      "sha256": "b43ee123ff5941c8b2d093cd870c27383545d300503650652d75be10e5efb1b5",
+      "bytes": 159
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "data/2.9 kV_cm.csv",
+      "path": "figure_2/data/2.9 kV_cm.csv",
+      "sha256": "32ed2d8c8b9bfd7645fa522e53ba3c9bfebd407a45c9ab245547f5f4ba3c55ac",
+      "bytes": 1948
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "data/2.5 kV_cm.csv",
+      "path": "figure_2/data/2.5 kV_cm.csv",
+      "sha256": "1207a3aeeec3c4bc0e2b3e70d5b236cc165cda6ab1f0179139edb67b905716a0",
+      "bytes": 2550
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "data/2.7 kV_cm.csv",
+      "path": "figure_2/data/2.7 kV_cm.csv",
+      "sha256": "cfc92c251ac91610b9e2302bfd250237dd2bd79bc2547c6c8802ecf4d6b82887",
+      "bytes": 2065
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "README.md",
+      "path": "figure_2/README.md",
+      "sha256": "bc22ac6a5c789031eb2e06e197f842f81c644096c5311c16461b56fd5291ca0a",
+      "bytes": 2505
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "colla_latex_single_column.tex",
+      "path": "figure_2/colla_latex_single_column.tex",
+      "sha256": "297710ed57c6b52bc046caee101faf838a1093a5a566262076d7ea8ca0667159",
+      "bytes": 650
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "colla_latex_panels.tex",
+      "path": "figure_2/colla_latex_panels.tex",
+      "sha256": "9dfd421549e90190c122932764a58bfd047a8c21035924ec6c6e91f79c83f54d",
+      "bytes": 1045
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "figures/colla_fig4_inset.png",
+      "path": "figure_2/figures/colla_fig4_inset.png",
+      "sha256": "9c47acf6dd524c36b3d5986346c33f46dbc9eec4a0fa867493799c96140854f6",
+      "bytes": 176782
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "figures/colla_fig4_main.png",
+      "path": "figure_2/figures/colla_fig4_main.png",
+      "sha256": "215611f6f8eb133158324e5eae1d0cf51d0ed46627c5eb4ff740399a5e06662c",
+      "bytes": 341514
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "figures/colla_fig4_single_column.pdf",
+      "path": "figure_2/figures/colla_fig4_single_column.pdf",
+      "sha256": "101c34c901df2415d2f4aff1426064172ce9c80e46c88a454bffcffa007bba90",
+      "bytes": 20613
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "figures/colla_fig4_dependences.png",
+      "path": "figure_2/figures/colla_fig4_dependences.png",
+      "sha256": "089fb54710750d20f94e66639c62cbaa3d81dcd7253cc3e5a46e2c43abed8a3c",
+      "bytes": 110557
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "figures/colla_fig4_single_column.png",
+      "path": "figure_2/figures/colla_fig4_single_column.png",
+      "sha256": "7b9fc0632320f8ae27500c7671010c6b0ae2cc3a67cce9aa9e0fcc3f97d2753b",
+      "bytes": 471038
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "figures/colla_fig4_inset.pdf",
+      "path": "figure_2/figures/colla_fig4_inset.pdf",
+      "sha256": "46178a64745be19a4b87abc590a6b06cc72c3440292fe8bf6964920ba2df4b64",
+      "bytes": 10934
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "figures/colla_fig4_main.pdf",
+      "path": "figure_2/figures/colla_fig4_main.pdf",
+      "sha256": "06d91a8773982de197e44b208b50117233179a610beeca82970e43f4b7ba6cd1",
+      "bytes": 16744
+    },
+    {
+      "package": "Figure_2_repository.zip",
+      "member": "requirements.txt",
+      "path": "figure_2/requirements.txt",
+      "sha256": "bde68ffcfb53dd010e2ca394340aee83803b9f8e90ecfb32b1c600cd4d3db081",
+      "bytes": 28
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/check_calculation.py",
+      "path": "figure_3/check_calculation.py",
+      "sha256": "5d8ddbca43ca343db8f5d11fbc13fb76d2428c5df08731576d37470b11a59c93",
+      "bytes": 1381
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/README.md",
+      "path": "figure_3/README.md",
+      "sha256": "bacffb9d82c2153306ae7cb70ff003dabf32bec967167a3ad998a768832f7af9",
+      "bytes": 6853
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/make_strain_dipole_orientation_figure.py",
+      "path": "figure_3/make_strain_dipole_orientation_figure.py",
+      "sha256": "8d84700bb8eed3c8a8b6be3ef578924955cd0ff3acb9eeff8d3fe26622c3235a",
+      "bytes": 13601
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/outputs/strain_dipoles_biaxial_compression.svg",
+      "path": "figure_3/outputs/strain_dipoles_biaxial_compression.svg",
+      "sha256": "e1093c9b249d9bf24b5ac9b1da1249bc33457a8fff9753cb32949580ba936688",
+      "bytes": 98492
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/outputs/strain_dipoles_biaxial_compression.png",
+      "path": "figure_3/outputs/strain_dipoles_biaxial_compression.png",
+      "sha256": "4468c34b8469216e592b5508534c40a8d38355c95c89507a2416d9bfbb68020a",
+      "bytes": 591040
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/outputs/strain_dipole_realization.npz",
+      "path": "figure_3/outputs/strain_dipole_realization.npz",
+      "sha256": "f7c858eeb35f242eb1f8ec905f433dbf0b14cc1b973229f4b4d5343f09a510bf",
+      "bytes": 19660
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/outputs/strain_dipole_ordering_three_panel.svg",
+      "path": "figure_3/outputs/strain_dipole_ordering_three_panel.svg",
+      "sha256": "b23c4de13080b26f54b0c2fc95916f5c5908baf1671377a05e508f74fd2f2a6b",
+      "bytes": 18997
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/outputs/strain_dipoles_biaxial_compression.pdf",
+      "path": "figure_3/outputs/strain_dipoles_biaxial_compression.pdf",
+      "sha256": "c0383dceecb6fb051d646710b23b4f9eb22bf441c86f718bc03bc8db4e339137",
+      "bytes": 30339
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/strain_dipole_calculations.tex",
+      "path": "figure_3/strain_dipole_calculations.tex",
+      "sha256": "6d35b3fe6280aa7badc7632779129f3628567cb35197fdbb592369c1ed42c209",
+      "bytes": 9242
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/make_three_panel_schematic.py",
+      "path": "figure_3/make_three_panel_schematic.py",
+      "sha256": "06373d2dc525cd4a19ca25ec33d4c9e6316413472f582f15bbc4d101efb3925f",
+      "bytes": 4651
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/references.bib",
+      "path": "figure_3/references.bib",
+      "sha256": "51ec47f5290afbb37a2c9d4389821547eccb942bd2873e71e6e2c705e3ae8916",
+      "bytes": 312
+    },
+    {
+      "package": "Figure_3_repository.zip",
+      "member": "strain_dipole_journal/requirements.txt",
+      "path": "figure_3/requirements.txt",
+      "sha256": "4c40934e438ae009a1eb0b5a9322cce029fba6ca1af6e314c088c1957cee0c04",
+      "bytes": 32
+    },
+    {
+      "package": "Figure_S3_repository.zip",
+      "member": "program for figure S3/make_lj_cage_with_center_particle.py",
+      "path": "figure_S3/make_lj_cage_with_center_particle.py",
+      "sha256": "dbb5095cc65a21f4e37872368fbaa4d3bde85963394ddd5646ab31ff59f54ba0",
+      "bytes": 20053
+    },
+    {
+      "package": "Figure_S3_repository.zip",
+      "member": "program for figure S3/README for strain dipole figure.rtf",
+      "path": "figure_S3/README for strain dipole figure.rtf",
+      "sha256": "47ca819caba73b8c5b673b5bfd74c7df678bc16aea71335bb38633e0e77637c7",
+      "bytes": 705
+    }
+  ],
+  "scientific_sources_preserved": [
+    "figure_1/data/run1_part1.json.gz",
+    "figure_1/data/run1_part2.json.gz",
+    "figure_1/data/run1_part3.json.gz",
+    "figure_1/plot_figure.py",
+    "figure_S1/data/run2_part1.json.gz",
+    "figure_S1/data/run2_part2.json.gz",
+    "figure_S1/data/run2_part3.json.gz",
+    "figure_S1/plot_figure.py",
+    "figure_S2/data/run3_part1.json.gz",
+    "figure_S2/data/run3_part2.json.gz",
+    "figure_S2/plot_figure.py",
+    "figure_2/generate_figures.py",
+    "figure_2/data/3.1 kV_cm.csv",
+    "figure_2/data/colla_fig3_digitized.csv",
+    "figure_2/data/2.9 kV_cm.csv",
+    "figure_2/data/2.5 kV_cm.csv",
+    "figure_2/data/2.7 kV_cm.csv",
+    "figure_3/check_calculation.py",
+    "figure_3/make_strain_dipole_orientation_figure.py",
+    "figure_3/make_three_panel_schematic.py",
+    "figure_S3/make_lj_cage_with_center_particle.py"
+  ],
+  "changes": [
+    "Deduplicated identical nested and unpacked copies in the supplied upload",
+    "Grouped six figure packages into manuscript-numbered folders",
+    "Added root runner, uniform entry wrappers for Figures 2/3/S3, documentation and checks",
+    "Renamed the S3 RTF instructions to README_original.rtf and added README.md",
+    "S3 wrapper additionally exports calculated states without changing original model code"
+  ],
+  "figure_checks": [
+    {
+      "figure": "figure_1",
+      "checks": [
+        "output/run1_revised_exposure_summary.json: numerical JSON identical",
+        "output/run1_figure1_revised_exposure.pdf: PDF rendered pixels identical",
+        "output/run1_figure1_revised_exposure.png: PNG byte-identical"
+      ]
+    },
+    {
+      "figure": "figure_S1",
+      "checks": [
+        "output/figure_S1_cumulative_revised_exposure.pdf: PDF rendered pixels identical",
+        "output/figure_S1_rate_revised_exposure.pdf: PDF rendered pixels identical",
+        "output/figure_S1_cumulative_revised_exposure.png: PNG byte-identical",
+        "output/figure_S1_revised_exposure.pdf: PDF rendered pixels identical",
+        "output/figure_S1_revised_exposure.png: PNG byte-identical",
+        "output/figure_S1_revised_exposure_summary.json: numerical JSON identical",
+        "output/figure_S1_rate_revised_exposure.png: PNG byte-identical"
+      ]
+    },
+    {
+      "figure": "figure_S2",
+      "checks": [
+        "output/figure_S2_revised_exposure.pdf: PDF rendered pixels identical",
+        "output/figure_S2_rate_revised_exposure.png: PNG byte-identical",
+        "output/figure_S2_revised_exposure_summary.json: numerical JSON identical",
+        "output/figure_S2_revised_exposure.png: PNG byte-identical",
+        "output/figure_S2_cumulative_revised_exposure.png: PNG byte-identical",
+        "output/figure_S2_rate_revised_exposure.pdf: PDF rendered pixels identical",
+        "output/figure_S2_cumulative_revised_exposure.pdf: PDF rendered pixels identical"
+      ]
+    },
+    {
+      "figure": "figure_2",
+      "checks": [
+        "figures/colla_fig4_dependences.png: PNG byte-identical",
+        "figures/colla_fig4_single_column.png: PNG byte-identical",
+        "figures/colla_fig4_inset.png: PNG byte-identical",
+        "figures/colla_fig4_inset.pdf: PDF rendered pixels identical",
+        "figures/colla_fig4_single_column.pdf: PDF rendered pixels identical",
+        "figures/colla_fig4_main.png: PNG byte-identical",
+        "figures/colla_fig4_main.pdf: PDF rendered pixels identical"
+      ]
+    },
+    {
+      "figure": "figure_3",
+      "checks": [
+        "outputs/strain_dipole_ordering_three_panel.svg: SVG byte-identical",
+        "outputs/strain_dipoles_biaxial_compression.pdf: PDF rendered pixels identical",
+        "outputs/strain_dipoles_biaxial_compression.png: PNG byte-identical",
+        "outputs/strain_dipole_realization.npz: all numerical arrays match"
+      ]
+    }
+  ],
+  "clean_extraction_output_checks": [
+    "figure_1/output/run1_figure1_revised_exposure.pdf",
+    "figure_1/output/run1_figure1_revised_exposure.png",
+    "figure_1/output/run1_revised_exposure_summary.json",
+    "figure_2/figures/colla_fig4_dependences.png",
+    "figure_2/figures/colla_fig4_inset.pdf",
+    "figure_2/figures/colla_fig4_inset.png",
+    "figure_2/figures/colla_fig4_main.pdf",
+    "figure_2/figures/colla_fig4_main.png",
+    "figure_2/figures/colla_fig4_single_column.pdf",
+    "figure_2/figures/colla_fig4_single_column.png",
+    "figure_3/outputs/strain_dipole_ordering_three_panel.svg",
+    "figure_3/outputs/strain_dipole_realization.npz",
+    "figure_3/outputs/strain_dipoles_biaxial_compression.pdf",
+    "figure_3/outputs/strain_dipoles_biaxial_compression.png",
+    "figure_S1/output/figure_S1_cumulative_revised_exposure.pdf",
+    "figure_S1/output/figure_S1_cumulative_revised_exposure.png",
+    "figure_S1/output/figure_S1_rate_revised_exposure.pdf",
+    "figure_S1/output/figure_S1_rate_revised_exposure.png",
+    "figure_S1/output/figure_S1_revised_exposure.pdf",
+    "figure_S1/output/figure_S1_revised_exposure.png",
+    "figure_S1/output/figure_S1_revised_exposure_summary.json",
+    "figure_S2/output/figure_S2_cumulative_revised_exposure.pdf",
+    "figure_S2/output/figure_S2_cumulative_revised_exposure.png",
+    "figure_S2/output/figure_S2_rate_revised_exposure.pdf",
+    "figure_S2/output/figure_S2_rate_revised_exposure.png",
+    "figure_S2/output/figure_S2_revised_exposure.pdf",
+    "figure_S2/output/figure_S2_revised_exposure.png",
+    "figure_S2/output/figure_S2_revised_exposure_summary.json",
+    "figure_S3/outputs/cage_results.json",
+    "figure_S3/outputs/lj_cage_with_center_particle_A0.15.pdf",
+    "figure_S3/outputs/lj_cage_with_center_particle_A0.15.png",
+    "figure_S3/outputs/lj_cage_with_undistorted_reference_A0.15.pdf",
+    "figure_S3/outputs/lj_cage_with_undistorted_reference_A0.15.png"
+  ]
+}
