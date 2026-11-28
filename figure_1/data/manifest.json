@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "run": 1,
+  "figure": "1",
+  "source_data_type": "Author-supplied processed JSON files; not raw-shot archive",
+  "compression": "gzip, lossless; decompressed source bytes unchanged",
+  "dataset_doi": "10.4121/5fe71572-e7a9-4c07-88dd-3dfda3ff99a2",
+  "data_license": "CC0-1.0",
+  "files": [
+    {
+      "run": 1,
+      "segment": 1,
+      "manuscript_figure": "1",
+      "original_upload_name": "7b1b4010-5798-4c90-b49c-943b213a19b7.json",
+      "bytes": 56344319,
+      "sha256": "b7832cb912aefdfe314990d6daefa9b7e35b6ec82d0706465dba4cb84618520a",
+      "timestamp_count": 2034,
+      "cumulative_count_entries": 813600,
+      "first_timestamp_seconds": 1729885690.809932,
+      "last_timestamp_seconds": 1730258372.5784001,
+      "uncompressed_name": "run1_part1.json",
+      "compressed_name": "run1_part1.json.gz",
+      "compressed_bytes": 5542158,
+      "compressed_sha256": "a5a803ee6914891dabfa1905ea3d2cd61d527ab28669e95b72d9546594499ce5"
+    },
+    {
+      "run": 1,
+      "segment": 2,
+      "manuscript_figure": "1",
+      "original_upload_name": "4550cd9e-a42c-40ba-9171-5518a2aee76b.json",
+      "bytes": 55661276,
+      "sha256": "b14e06ea78ddd6669ce54036b528cb527d28a7d62b2682bdd8a253a069711221",
+      "timestamp_count": 1937,
+      "cumulative_count_entries": 774800,
+      "first_timestamp_seconds": 1730258625.246173,
+      "last_timestamp_seconds": 1730673022.186368,
+      "uncompressed_name": "run1_part2.json",
+      "compressed_name": "run1_part2.json.gz",
+      "compressed_bytes": 5956021,
+      "compressed_sha256": "f3a28ed9b9881a8c891dc783cb782ba0cd26bdad4d2e5459b970e961f754f287"
+    },
+    {
+      "run": 1,
+      "segment": 3,
+      "manuscript_figure": "1",
+      "original_upload_name": "10c181ef-ea68-4e14-9e85-0522c7383b8e.json",
+      "bytes": 49390430,
+      "sha256": "fd7b0c1146cfea5580633f2246091e7ac980654de8b25a666f9b21c75b11abe3",
+      "timestamp_count": 2080,
+      "cumulative_count_entries": 832000,
+      "first_timestamp_seconds": 1730728594.171746,
+      "last_timestamp_seconds": 1731136079.5653222,
+      "uncompressed_name": "run1_part3.json",
+      "compressed_name": "run1_part3.json.gz",
+      "compressed_bytes": 2993392,
+      "compressed_sha256": "d36f54be8a74709a1babc6eca29f229fc2eb2afffce470cf8e0e1b5f4122db73"
+    }
+  ]
+}

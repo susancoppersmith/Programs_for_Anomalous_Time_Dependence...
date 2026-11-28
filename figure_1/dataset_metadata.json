@@ -1,0 +1,142 @@
+{
+  "doi": "10.4121/5fe71572-e7a9-4c07-88dd-3dfda3ff99a2",
+  "titles": [
+    {
+      "title": "Data supporting the publication \"Qubit error bursts in superconducting quantum processors of Quantum Inspire: quasiparticle pumping and anomalous time dependence\""
+    }
+  ],
+  "creators": [
+    {
+      "name": "Di Carlo, Giuseppe Ruggero",
+      "nameType": "Personal",
+      "givenName": "Giuseppe Ruggero",
+      "familyName": "Di Carlo",
+      "nameIdentifiers": [
+        {
+          "nameIdentifier": "0000-0003-0354-6570",
+          "nameIdentifierScheme": "https://orcid.org/"
+        }
+      ],
+      "affiliation": []
+    },
+    {
+      "name": "Samiotis, Marios",
+      "nameType": "Personal",
+      "givenName": "Marios",
+      "familyName": "Samiotis",
+      "nameIdentifiers": [
+        {
+          "nameIdentifier": "0009-0006-8610-2949",
+          "nameIdentifierScheme": "https://orcid.org/"
+        }
+      ],
+      "affiliation": []
+    },
+    {
+      "name": "Kamlapure, Anand",
+      "nameType": "Personal",
+      "givenName": "Anand",
+      "familyName": "Kamlapure",
+      "nameIdentifiers": [
+        {
+          "nameIdentifier": "0000-0002-1375-1730",
+          "nameIdentifierScheme": "https://orcid.org/"
+        }
+      ],
+      "affiliation": []
+    },
+    {
+      "name": "Finkel, Matvey",
+      "nameType": "Personal",
+      "givenName": "Matvey",
+      "familyName": "Finkel",
+      "nameIdentifiers": [
+        {
+          "nameIdentifier": "0000-0002-2832-7959",
+          "nameIdentifierScheme": "https://orcid.org/"
+        }
+      ],
+      "affiliation": []
+    },
+    {
+      "name": "Muthusubramanian, Nandini",
+      "nameType": "Personal",
+      "givenName": "Nandini",
+      "familyName": "Muthusubramanian",
+      "nameIdentifiers": [
+        {
+          "nameIdentifier": "0000-0003-0332-0280",
+          "nameIdentifierScheme": "https://orcid.org/"
+        }
+      ],
+      "affiliation": []
+    },
+    {
+      "name": "Beekman, Marc",
+      "nameType": "Personal",
+      "givenName": "Marc",
+      "familyName": "Beekman",
+      "nameIdentifiers": [
+        {
+          "nameIdentifier": "0000-0002-2010-5833",
+          "nameIdentifierScheme": "https://orcid.org/"
+        }
+      ],
+      "affiliation": []
+    },
+    {
+      "name": "Haider, Nadia",
+      "givenName": "Nadia",
+      "familyName": "Haider",
+      "affiliation": [],
+      "nameIdentifiers": []
+    },
+    {
+      "name": "Segers, Bart",
+      "givenName": "Bart",
+      "familyName": "Segers",
+      "affiliation": [],
+      "nameIdentifiers": []
+    },
+    {
+      "name": "Sanclemente, Santiago Valles",
+      "nameType": "Personal",
+      "givenName": "Santiago Valles",
+      "familyName": "Sanclemente",
+      "nameIdentifiers": [
+        {
+          "nameIdentifier": "0009-0000-0741-5071",
+          "nameIdentifierScheme": "https://orcid.org/"
+        }
+      ],
+      "affiliation": []
+    },
+    {
+      "name": "DiCarlo, Leonardo",
+      "nameType": "Personal",
+      "givenName": "Leonardo",
+      "familyName": "DiCarlo",
+      "nameIdentifiers": [
+        {
+          "nameIdentifier": "0000-0002-2924-6085",
+          "nameIdentifierScheme": "https://orcid.org/"
+        }
+      ],
+      "affiliation": []
+    }
+  ],
+  "publicationYear": 2026,
+  "publisher": "4TU.ResearchData",
+  "url": "https://data.4tu.nl/datasets/5fe71572-e7a9-4c07-88dd-3dfda3ff99a2",
+  "rightsList": [
+    {
+      "rights": "Creative Commons Zero v1.0 Universal",
+      "rightsUri": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc0-1.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "metadata_source": "https://api.datacite.org/dois/10.4121/5fe71572-e7a9-4c07-88dd-3dfda3ff99a2",
+  "retrieved_date": "2026-11-28"
+}
