@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "run": 3,
+  "figure": "S2",
+  "source_data_type": "Author-supplied processed JSON files; not raw-shot archive",
+  "compression": "gzip, lossless; decompressed source bytes unchanged",
+  "dataset_doi": "10.4121/5fe71572-e7a9-4c07-88dd-3dfda3ff99a2",
+  "data_license": "CC0-1.0",
+  "files": [
+    {
+      "run": 3,
+      "segment": 1,
+      "manuscript_figure": "S2",
+      "original_upload_name": "9e5beaeb-9de0-465c-9e29-add0199e8b3f.json",
+      "bytes": 117750305,
+      "sha256": "df55b5b01036ea6375efdf26254676e21e892201207cc4b34249ce542ebf2de6",
+      "timestamp_count": 4589,
+      "cumulative_count_entries": 1835600,
+      "first_timestamp_seconds": 1725474918.5738916,
+      "last_timestamp_seconds": 1726057893.0920205,
+      "uncompressed_name": "run3_part1.json",
+      "compressed_name": "run3_part1.json.gz",
+      "compressed_bytes": 8342092,
+      "compressed_sha256": "6966c945e017e57e07119e33d690c3637b76c230552f69d0fd28e96d0aa4e0a0"
+    },
+    {
+      "run": 3,
+      "segment": 2,
+      "manuscript_figure": "S2",
+      "original_upload_name": "15d7aa9f-3802-4f9f-bc9d-8a095439481b.json",
+      "bytes": 45301885,
+      "sha256": "c0c2922a6c7f632f82a35de66ed0b40c533e8d21a1f0ec45f814887e5ce43907",
+      "timestamp_count": 1349,
+      "cumulative_count_entries": 539600,
+      "first_timestamp_seconds": 1726060095.1983895,
+      "last_timestamp_seconds": 1726343938.3397052,
+      "uncompressed_name": "run3_part2.json",
+      "compressed_name": "run3_part2.json.gz",
+      "compressed_bytes": 6763954,
+      "compressed_sha256": "5b8ebc3f128b460e8d2e2e20ec9f86ae34585fe4f819754332fca792a1f32347"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "run": 3,
+  "figure": "S2",
+  "base_day": 20.0,
+  "final_elapsed_day": 30.058099141360984,
+  "window_blocks": 20,
+  "gap_threshold_seconds": 600.0,
+  "gap_count": 12,
+  "total_retained_blocks": 5938,
+  "total_events": 1713,
+  "total_acquisition_hours": 13.934506666666671,
+  "max_smoothed_rate_per_hour": 1683.238636363636,
+  "smoothing_windows": 5757,
+  "blocks_in_segments_too_short_for_smoothing": 10,
+  "error_bar_standard_deviations": 1.0,
+  "uncertainty_method": "Symmetric sqrt(N)/T estimated one-standard-deviation Poisson counting errors; N is the unsmoothed total count and T is acquisition exposure in hours. Assumes independent Poisson events and known exposures. Not exact confidence intervals; no systematic or correlation adjustment.",
+  "input_files": [
+    {
+      "file": "run3_part1.json",
+      "sha256": "df55b5b01036ea6375efdf26254676e21e892201207cc4b34249ce542ebf2de6",
+      "retained_blocks": 4589,
+      "attempted_blocks": 4589,
+      "events": 1701,
+      "live_seconds_per_block": 8.4,
+      "overhead_seconds_per_block": 0.04799999999999939,
+      "exposure_seconds_per_block": 8.448,
+      "overhead_of_unretained_attempts_excluded_seconds": 0.0
+    },
+    {
+      "file": "run3_part2.json",
+      "sha256": "c0c2922a6c7f632f82a35de66ed0b40c533e8d21a1f0ec45f814887e5ce43907",
+      "retained_blocks": 1349,
+      "attempted_blocks": 1350,
+      "events": 12,
+      "live_seconds_per_block": 8.4,
+      "overhead_seconds_per_block": 0.04799999999999946,
+      "exposure_seconds_per_block": 8.448,
+      "overhead_of_unretained_attempts_excluded_seconds": 0.04799999999999946
+    }
+  ],
+  "averaging_windows": [
+    {
+      "start_day": 21.0,
+      "end_day": 23.0,
+      "retained_blocks": 1445,
+      "events": 244,
+      "acquisition_hours": 3.390933333333334,
+      "rate_per_hour": 71.95659012268008,
+      "standard_error_per_hour": 4.606548644959099,
+      "rate_minus_sigma": 67.35004147772098,
+      "rate_plus_sigma": 76.56313876763919,
+      "block_count_variance_to_mean": 1.0531821897279872
+    },
+    {
+      "start_day": 26.0,
+      "end_day": 29.5,
+      "retained_blocks": 1441,
+      "events": 24,
+      "acquisition_hours": 3.3815466666666674,
+      "rate_per_hour": 7.097344016150399,
+      "standard_error_per_hour": 1.448739280713664,
+      "rate_minus_sigma": 5.648604735436734,
+      "rate_plus_sigma": 8.546083296864063,
+      "block_count_variance_to_mean": 1.0674189814814816
+    }
+  ]
+}
