@@ -1,0 +1,266 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="560" viewBox="0 0 1800 560">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222" />
+    </marker>
+  </defs>
+  <rect width="1800" height="560" fill="white" />
+  <g transform="translate(22,84)">
+    <text x="0" y="0" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">(a)</text>
+    <polygon points="20,170 245,88 486,170 260,253" fill="#f8fbfe" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" fill-opacity=".72" />
+    <polygon points="20,170 260,253 260,350 20,264" fill="#f8fbfe" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" fill-opacity=".72" />
+    <polygon points="260,253 486,170 486,264 260,350" fill="#f8fbfe" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" fill-opacity=".72" />
+    <path d="M245,88 V184 M245,184 L486,264 M245,184 L20,264" fill="none" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" />
+    <g transform="">
+      <g transform="translate(70,218) rotate(-8)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(103,248) rotate(7)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(133,208) rotate(-57)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(162,187) rotate(38)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(187,232) rotate(2)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(211,210) rotate(-13)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(235,272) rotate(18)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(264,239) rotate(-31)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(291,201) rotate(17)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(319,260) rotate(12)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(342,221) rotate(-19)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(369,182) rotate(27)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(393,242) rotate(-12)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(420,221) rotate(21)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(149,179) rotate(68)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(207,257) rotate(91)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(328,195) rotate(83)" opacity=".38" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(276,162) rotate(87)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+    </g>
+  </g>
+  <g transform="translate(648,84)">
+    <text x="0" y="0" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">(b)</text>
+    <polygon points="6,168 245,80 502,168 260,255" fill="none" stroke="#9bb3c9" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 6" />
+    <path d="M6,168 V272 L260,365 L502,272 V168 M245,80 V181 L502,272 M245,181 L6,272" fill="none" stroke="#9bb3c9" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 6" />
+    <polygon points="28,172 245,96 468,172 260,247" fill="#f8fbfe" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" fill-opacity=".72" />
+    <polygon points="28,172 260,247 260,357 28,277" fill="#f8fbfe" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" fill-opacity=".72" />
+    <polygon points="260,247 468,172 468,277 260,357" fill="#f8fbfe" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" fill-opacity=".72" />
+    <path d="M245,96 V194 M245,194 L468,277 M245,194 L28,277" fill="none" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" />
+    <g transform="translate(10,7) scale(.95,1.035)">
+      <g transform="translate(70,218) rotate(-8)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(103,248) rotate(7)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(133,208) rotate(-57)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(162,187) rotate(38)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(187,232) rotate(2)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(211,210) rotate(-13)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(235,272) rotate(18)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(264,239) rotate(-31)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(291,201) rotate(17)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(319,260) rotate(12)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(342,221) rotate(-19)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(369,182) rotate(27)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(393,242) rotate(-12)" opacity="1" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(420,221) rotate(21)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(149,179) rotate(68)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(207,257) rotate(91)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(328,195) rotate(83)" opacity=".38" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(276,162) rotate(87)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+    </g>
+  </g>
+  <g transform="translate(1285,84)">
+    <text x="0" y="0" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="29" font-weight="700" text-anchor="start">(c)</text>
+    <polygon points="6,168 245,80 502,168 260,255" fill="none" stroke="#9bb3c9" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 6" />
+    <path d="M6,168 V272 L260,365 L502,272 V168 M245,80 V181 L502,272 M245,181 L6,272" fill="none" stroke="#9bb3c9" stroke-width="1.8" stroke-linejoin="round" stroke-dasharray="6 6" />
+    <polygon points="28,172 245,96 468,172 260,247" fill="#f8fbfe" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" fill-opacity=".72" />
+    <polygon points="28,172 260,247 260,357 28,277" fill="#f8fbfe" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" fill-opacity=".72" />
+    <polygon points="260,247 468,172 468,277 260,357" fill="#f8fbfe" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" fill-opacity=".72" />
+    <path d="M245,96 V194 M245,194 L468,277 M245,194 L28,277" fill="none" stroke="#4f7396" stroke-width="2.1" stroke-linejoin="round" />
+    <g transform="translate(10,7) scale(.95,1.035)">
+      <g transform="translate(70,218) rotate(-8)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(103,248) rotate(7)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(133,208) rotate(-57)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(162,187) rotate(38)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(187,232) rotate(2)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(211,210) rotate(-13)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(235,272) rotate(18)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(264,239) rotate(-31)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(291,201) rotate(17)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(319,260) rotate(12)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(342,221) rotate(-19)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(369,182) rotate(27)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(393,242) rotate(-12)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(420,221) rotate(21)" opacity="1" fill="none" stroke="#db5d2c">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(149,179) rotate(68)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(207,257) rotate(91)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(328,195) rotate(83)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+      <g transform="translate(276,162) rotate(87)" opacity=".38" fill="none" stroke="#7552a0">
+        <ellipse cx="0" cy="0" rx="5.2" ry="14.5" stroke-width="2" />
+        <path d="M-4.7,0 H4.7 M0,-13 V13" stroke-width="1.6" stroke-linecap="round" />
+      </g>
+    </g>
+  </g>
+  <path d="M530,305 H620" fill="none" stroke="#222" stroke-width="6" marker-end="url(#arrowhead)" />
+  <path d="M1165,250 H1245" fill="none" stroke="#222" stroke-width="6" marker-end="url(#arrowhead)" />
+  <path d="M1245,318 H1165" fill="none" stroke="#222" stroke-width="6" marker-end="url(#arrowhead)" />
+  <text x="575" y="390" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="500" text-anchor="middle">Cooling</text>
+  <text x="655" y="147" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="500" text-anchor="middle">Strained</text>
+  <text x="655" y="176" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="500" text-anchor="middle">substrate</text>
+  <text x="1205" y="144" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="500" text-anchor="middle">Ordering</text>
+  <text x="1205" y="174" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="500" text-anchor="middle">transition</text>
+  <text x="1205" y="393" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="500" text-anchor="middle">Thermal</text>
+  <text x="1205" y="423" fill="#111" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="500" text-anchor="middle">reset</text>
+</svg>

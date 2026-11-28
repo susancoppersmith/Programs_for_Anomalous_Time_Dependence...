@@ -1,0 +1,190 @@
+% Include after \begin{document} using \input{strain_dipole_calculations}.
+% Add the entry in references.bib to the manuscript bibliography.
+
+\section{Elastic-dipole model and numerical calculation}
+\label{app:strain-dipole-calculation}
+
+We consider $N=36$ fixed two-site interstitial defects in a thin-film
+geometry. The occupation variable $\sigma_i=\pm1$ labels the two allowed
+atomic positions of defect $i$. Its elastic-dipole tensor can be written as
+\begin{equation}
+ P^{(i)}(\sigma_i)=\overline P^{(i)}+
+                 \frac{\sigma_i}{2}\Delta P^{(i)}.
+\end{equation}
+The principal axes of $\Delta P^{(i)}$ are quenched: changes in $\sigma_i$
+represent interstitial hops, not rotations of the tensor axes. Both visible
+principal-axis lines in a glyph are colored orange for $\sigma_i=+1$ and
+purple for $\sigma_i=-1$.
+
+\subsection{Energy and elastic Green tensor}
+
+The dimensionless energy minimized in the calculation is
+\begin{equation}
+ H=\frac12\sum_{i\ne j}J_{ij}\sigma_i\sigma_j
+       -\sum_i(h_i+b_i)\sigma_i,
+ \label{eq:sd-energy}
+\end{equation}
+with independent quenched local biases $h_i$. The pair coefficients and
+uniform-strain-induced biases are defined numerically by
+\begin{equation}
+ J_{ij}=30\,\Delta P^{(i)}_{ab}
+          G_{ac,bd}(\mathbf r_i-\mathbf r_j)\Delta P^{(j)}_{cd},
+ \qquad J_{ii}=0,
+ \label{eq:sd-pair}
+\end{equation}
+\begin{equation}
+ b_i=80\,\Delta P^{(i)}:e,\qquad
+ e=\mathrm{diag}(-1,-1,0.12).
+ \label{eq:sd-bias}
+\end{equation}
+Here $G_{ac,bd}=\partial_b\partial_dG_{ac}$, repeated Cartesian indices
+are summed, and $A:B=\sum_{ab}A_{ab}B_{ab}$. For the zero-applied-strain
+calculation $b_i=0$; the strained calculation uses Eq.~(\ref{eq:sd-bias}).
+
+The host is represented by the Kelvin Green tensor of an unbounded isotropic
+elastic medium, with $\nu=0.30$ and $\mu=1$ in model units
+\cite{Clouet2018}:
+\begin{equation}
+ G_{ac}(\mathbf r)=\frac{(3-4\nu)\delta_{ac}+n_an_c}
+                        {16\pi\mu(1-\nu)r},\qquad
+ n_a=\frac{r_a}{r}.
+\end{equation}
+Its second derivative is evaluated analytically as
+\begin{equation}
+ G_{ac,bd}(\mathbf r)=\frac{\mathcal A_{acbd}(\mathbf n)}
+                            {16\pi\mu(1-\nu)r^3},
+\end{equation}
+where
+\begin{eqnarray}
+ \mathcal A_{acbd}&=&(3-4\nu)\delta_{ac}(3n_bn_d-\delta_{bd})
+                  +\delta_{ad}\delta_{cb}+\delta_{cd}\delta_{ab}
+                  \nonumber\\
+ &&-3\bigl(\delta_{ad}n_cn_b+\delta_{cd}n_an_b
+       +\delta_{ab}n_cn_d+\delta_{cb}n_an_d+\delta_{bd}n_an_c\bigr)
+                  \nonumber\\
+ &&+15n_an_cn_bn_d.
+\end{eqnarray}
+All pairs are included without a cutoff, periodic images, or self interactions.
+
+The coefficients $30$ and $80$ specify the chosen model normalization. They
+are not dimensional material constants. When the physical elastic dipoles
+are parameterized as $\overline P+\sigma\Delta P/2$, the physical pair
+coefficient contains a factor $1/4$, while the coupling to an imposed physical
+strain is $-\sigma\Delta P:\epsilon/2$. These factors must be included when
+mapping the numerical coefficients to dimensional quantities. In particular,
+$e$ specifies relative strain components; its entry $-1$ does not represent
+a literal physical compression of unit magnitude. Contributions linear in
+$\sigma_i$ from fixed mean tensors can be incorporated in the local biases.
+
+The ratio $80/5=16$ compares the applied-bias coefficient with the standard
+deviation of the quenched biases. The actual applied bias at each site also
+contains $\Delta P^{(i)}:e$ and therefore need not be sixteen times that
+standard deviation. A dominant uniform bias selects occupations, with
+orientation-dependent signs, without producing free rotation of the defects.
+
+\subsection{Positions, tensors, and random distributions}
+
+The lateral positions, measured in grid-spacing units, are
+$x_i=m_i+1/2+\eta_{xi}$ and $y_i=n_i+1/2+\eta_{yi}$, where
+$m_i,n_i\in\{0,\ldots,5\}$ enumerate a $6\times6$ grid and each
+$\eta$ is independent and uniform on $[-0.19,0.19)$. Fractional depths are
+\begin{equation}
+ f_{zi}=\mathrm{clip}(0.50+\zeta_i,\,0.28,\,0.72),\qquad
+ \zeta_i\sim\mathcal N(0,0.105^2).
+\end{equation}
+The interaction coordinates are $\mathbf r_i=(x_i,y_i,0.50f_{zi})$ and
+the fractional drawing coordinates are $(x_i/6,y_i/6,f_{zi})$.
+Here $\mathcal N(m,s^2)$ denotes a normal distribution with mean $m$
+and standard deviation $s$. Clipping sets samples outside the stated bounds
+to the nearest endpoint rather than redrawing them.
+
+The fixed difference tensors have the form
+\begin{equation}
+ \Delta P^{(i)}=-0.40I+1.40\,\mathbf u_i\mathbf u_i^{\mathsf T},
+\end{equation}
+so their principal values are $(-0.40,-0.40,1.00)$. Exactly nine sites are
+chosen uniformly without replacement to comprise a nearly-in-plane minority.
+For the other 27 sites, the polar angle is uniform between $10^\circ$ and
+$45^\circ$ from the film normal. Minority polar angles are
+$\mathrm{clip}(\pi/2+\xi_i,1.25,1.89)$ radians, with
+$\xi_i\sim\mathcal N(0,0.12^2)$. All azimuths are independent and uniform
+on $[0,2\pi)$. Thus the backbone distribution is uniform in polar angle,
+not in solid angle. The local biases are independently sampled as
+$h_i\sim\mathcal N(0,5^2)$.
+
+All draws use NumPy's PCG64 generator initialized by
+\texttt{default\_rng(20261009)}. One sequential stream generates positions,
+orientations and subset membership, local fields, zero-field annealing, and
+then strained annealing. Initial occupations are independent with equal
+probabilities for $+1$ and $-1$. Trial sites are sampled uniformly from the
+36 indices. Positive-energy Metropolis tests use uniform variates on $[0,1)$.
+
+\subsection{Minimization and rendering}
+
+For each bias condition, 32 random initial configurations are annealed over
+75 logarithmically spaced temperatures from $2.5$ to $0.012$ in units with
+$k_{\rm B}=1$. At each temperature $10N=360$ single-site flips are attempted.
+A proposed flip is accepted if it lowers the energy or with probability
+$\exp(-\Delta H/T)$ otherwise. The flip energy is
+\begin{equation}
+ \Delta H_i=-2\sigma_i\left[\sum_jJ_{ij}\sigma_j-(h_i+b_i)\right].
+\end{equation}
+Each run is followed by deterministic descent, repeatedly flipping the site
+with the most negative $\Delta H_i$, until no value is below $-10^{-12}$.
+The lowest energy attained over the 32 runs is retained. These are
+single-flip-stable low-energy states, not certified global ground states.
+The annealing schedule is an optimization procedure, not a model of measured
+cooling rates or transition kinetics.
+
+Positions, tensor axes, local biases, and pair coefficients are identical
+in the two calculations; only $b_i$ changes. The drawing maps fractional
+positions onto boxes of lengths $(3.60,2.84,0.30)$ and $(3.12,2.46,0.345)$.
+The displayed deformation is visually enlarged and specified independently
+of the energetic bias. It does not update the interaction coordinates or
+the coupling matrix. Minority glyphs are drawn at opacity $0.38$ and
+backbone glyphs at $0.95$, without changing their interaction strengths.
+
+The calculation is illustrative and does not include elastic anisotropy,
+film-surface image interactions, or substrate boundary conditions. Numerical
+checks compare the analytic Hessian against independent finite differences
+and verify reciprocity of the pair coefficients and single-flip stability
+of both saved states. The zero-field energy for the specified realization
+is $H=-145.127673$, rounded to six decimals in model units.
+
+\begin{table}[t]
+\caption{\label{tab:sd-numerics}Numerical parameters of the elastic-dipole calculation.}
+\centering\small
+\begin{tabular}{ll}
+\hline\hline
+Quantity & Value \\
+\hline
+Site count and seed & $36$; \texttt{20261009} \\
+Lateral jitter & $U(-0.19,0.19)$ grid spacings \\
+Depth & \shortstack[l]{$f_z=\mathrm{clip}(0.50+\mathcal N(0,0.105^2),0.28,0.72)$\\$z=0.50f_z$ in grid-spacing units} \\
+Backbone axes & $27$ sites; $\theta\sim U(10^\circ,45^\circ)$ \\
+Minority axes & \shortstack[l]{$9$ sites; $\theta=\mathrm{clip}(\pi/2+\mathcal N(0,0.12^2),1.25,1.89)$\\Angles in radians for this row} \\
+Azimuths & $\phi\sim U(0,2\pi)$ \\
+Tensor eigenvalues & $(-0.40,-0.40,1.00)$ \\
+Elastic constants & $\nu=0.30$, $\mu=1$ \\
+Pair prefactor & $30$ \\
+Quenched biases & $h_i\sim\mathcal N(0,5^2)$ \\
+Strain template and bias prefactor & $e=\mathrm{diag}(-1,-1,0.12)$; $80$ \\
+Restarts & $32$ per bias condition \\
+Annealing & $75$ logarithmic temperatures: $2.5$ to $0.012$ \\
+Attempts per temperature & $360$ \\
+Descent tolerance & $10^{-12}$ in energy-change units \\
+\hline\hline
+\end{tabular}
+\end{table}
+
+\subsection{Three-panel conceptual schematic}
+
+The accompanying three-panel diagram uses 18 explicitly specified glyph
+positions, fixed axes, and occupations to illustrate the sequence from an
+unstrained disordered substrate to a strained substrate with unchanged
+occupations and then to a strain-selected occupation pattern. It is a
+conceptual vector drawing, not an additional numerical realization of the
+36-site interacting model. Dashed outlines mark the unstrained reference
+geometry. The labels ``Ordering transition'' and ``Thermal reset'' describe
+the intended conceptual sequence and do not denote calculated transition
+temperatures, rates, or trajectories.
