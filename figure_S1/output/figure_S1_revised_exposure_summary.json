@@ -1,0 +1,78 @@
+{
+  "run": 2,
+  "figure": "S1",
+  "base_day": 22.0,
+  "final_elapsed_day": 31.866023338674395,
+  "window_blocks": 20,
+  "gap_threshold_seconds": 600.0,
+  "gap_count": 8,
+  "total_retained_blocks": 5633,
+  "total_events": 2290,
+  "total_acquisition_hours": 13.218773333333335,
+  "max_smoothed_rate_per_hour": 2705.965909090909,
+  "smoothing_windows": 5498,
+  "blocks_in_segments_too_short_for_smoothing": 2,
+  "error_bar_standard_deviations": 1.0,
+  "uncertainty_method": "Symmetric sqrt(N)/T estimated one-standard-deviation Poisson counting errors; N is the unsmoothed total count and T is acquisition exposure in hours. Assumes independent Poisson events and known exposures. Not exact confidence intervals; no systematic or correlation adjustment.",
+  "input_files": [
+    {
+      "file": "run2_part1.json",
+      "sha256": "81855612b73ecec94d5a83e7e6f001d2bcadfaafc625f60377403e9a02562771",
+      "retained_blocks": 1762,
+      "attempted_blocks": 1762,
+      "events": 325,
+      "live_seconds_per_block": 8.4,
+      "overhead_seconds_per_block": 0.047999999999999494,
+      "exposure_seconds_per_block": 8.448,
+      "overhead_of_unretained_attempts_excluded_seconds": 0.0
+    },
+    {
+      "file": "run2_part2.json",
+      "sha256": "3c269d5fabcdb35c7351c1da815d3584f666a1838b1cae9c39226b92a973a082",
+      "retained_blocks": 2106,
+      "attempted_blocks": 2178,
+      "events": 1927,
+      "live_seconds_per_block": 8.4,
+      "overhead_seconds_per_block": 0.047999999999999106,
+      "exposure_seconds_per_block": 8.447999999999999,
+      "overhead_of_unretained_attempts_excluded_seconds": 3.4559999999999356
+    },
+    {
+      "file": "run2_part3.json",
+      "sha256": "7c7a144b41190c1ff92e5e1a78a7b7b8608efed3c7cbaf2767a9dea3bfb80149",
+      "retained_blocks": 1765,
+      "attempted_blocks": 1765,
+      "events": 38,
+      "live_seconds_per_block": 8.4,
+      "overhead_seconds_per_block": 0.047999999999999626,
+      "exposure_seconds_per_block": 8.448,
+      "overhead_of_unretained_attempts_excluded_seconds": 0.0
+    }
+  ],
+  "averaging_windows": [
+    {
+      "start_day": 23.0,
+      "end_day": 25.0,
+      "retained_blocks": 1231,
+      "events": 221,
+      "acquisition_hours": 2.888746666666667,
+      "rate_per_hour": 76.50376633926592,
+      "standard_error_per_hour": 5.146200225467505,
+      "rate_minus_sigma": 71.35756611379841,
+      "rate_plus_sigma": 81.64996656473343,
+      "block_count_variance_to_mean": 0.9569951808115366
+    },
+    {
+      "start_day": 28.0,
+      "end_day": 31.5,
+      "retained_blocks": 1987,
+      "events": 61,
+      "acquisition_hours": 4.6628266666666685,
+      "rate_per_hour": 13.082193347668934,
+      "standard_error_per_hour": 1.6750032189144177,
+      "rate_minus_sigma": 11.407190128754516,
+      "rate_plus_sigma": 14.757196566583351,
+      "block_count_variance_to_mean": 1.0025919138890267
+    }
+  ]
+}
